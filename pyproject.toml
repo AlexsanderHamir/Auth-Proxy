@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "auth-proxy"
+version = "1.0.0"
+description = "Basic authentication proxy server with database"
+authors = ["Alexasnder <alexsander@berri.ai>"]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+flask = "^3.0.0"
+sqlalchemy = "^2.0.23"
+psycopg2-binary = "^2.9.9"
+python-dotenv = "^1.0.0"
+requests = "^2.31.0"
+
+[tool.poetry.group.dev.dependencies]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
